@@ -1206,6 +1206,9 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     steam: { pal: { k: "#1e1e26", n: "#2f4f8f", w: "#e8e8ee", r: "#ff4a1c", E: "#ffffff", e: "#1e1e26", m: "#ffd23a" },
       rows: ["", "", "", "", "..kkkk....kkkk..", ".knnnnkkkknnnnk.", "knnwnnnnnnnnrnnk", "knwwwnEnnEnrnrnk", "knnwnnennennrnnk", "knnnnnnmmnnnnnnk",
         "knnnnkkkkkknnnnk", "knnnk......knnnk", ".kkk........kkk."] },
+    gemini: { pal: { k: "#1e1e26", b: "#4a8cff", p: "#a46cff", E: "#ffffff", e: "#1e1e26", m: "#ff4a1c", y: "#ffd23a" },
+      rows: ["", ".......kk....y..", "......kbpk..yyy.", "......kbpk...y..", ".....kbbppk.....", "....kbbbpppk....", "..kkbbEbbEppkk..", "kkbbbbebbeppppkk",
+        "..kkbbbmmpppkk..", "....kbbbpppk....", ".....kbbppk.....", "......kbpk......", "......kbpk......", ".......kk......."] },
     book: { pal: { k: "#1e1e26", r: "#c83c3c", p: "#fff3e0", y: "#ffd23a", E: "#ffffff", e: "#1e1e26", m: "#1e1e26" },
       rows: ["", "..kkkkkkkkkkkk..", ".krrrrrrrrrrrpk.", ".krrrrrrrrrrrpk.", ".krrEErrrEErrpk.", ".krrEerrrEerrpk.", ".krrrrrrrrrrrpk.", ".krrrrmmmrrrrpk.",
         ".krrrrrrrrrrrpk.", ".kryyyyyyyyrrpk.", ".krrrrrrrrrrrpk.", ".kkkkkkkkkkkkpk.", ".kppppppppppppk.", "..kkkkkkkkkkkk..", "...kk......kk..."] },
@@ -1225,7 +1228,7 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     return c;
   };
   const monCache = new Map();
-  const MON_GUESS = [["키보드", "keyboard"], ["태블릿", "tablet"], ["스팀", "steam"], ["책", "book"], ["투썸", "cafe"], ["기프티콘", "cafe"]];
+  const MON_GUESS = [["키보드", "keyboard"], ["태블릿", "tablet"], ["스팀", "steam"], ["책", "book"], ["투썸", "cafe"], ["제미나이", "gemini"], ["기프티콘", "cafe"]];
   function monArt(look, name) {
     if (!MON_ART[look]) look = (MON_GUESS.find(([word]) => name.includes(word)) || [0, "gift"])[1];
     if (!monCache.has(look)) monCache.set(look, pixelArt(MON_ART[look], 16, 16));

@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="2026.11.29(일) 12:00 · 영등포. 데이터, 아트, 게임의 장벽이 무너진 세상에서 우리는 무엇을 해야 하는가. 참가·발표 접수 중.">
+<meta name="description" content="2026.11.29(일) 영등포에서 열린 제4회 PGR21 AI 세미나의 기록. 33명이 모여 데이터, 아트, 게임에 대한 발표 10개를 나눴습니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PGR21 AI Seminar">
 <meta property="og:url" content="https://blueknight0.github.io/pgr21-ai-seminar/">
 <meta property="og:title" content="제4회 PGR21 AI 세미나 · Generation is Done">
-<meta property="og:description" content="2026.11.29(일) 12:00 · 영등포. 데이터, 아트, 게임의 장벽이 무너진 세상에서 우리는 무엇을 해야 하는가. 참가·발표 접수 중.">
-<meta property="og:image" content="https://blueknight0.github.io/pgr21-ai-seminar/og.png?v=2">
+<meta property="og:description" content="2026.11.29(일) 영등포에서 열린 제4회 PGR21 AI 세미나의 기록. 33명이 모여 데이터, 아트, 게임에 대한 발표 10개를 나눴습니다.">
+<meta property="og:image" content="https://blueknight0.github.io/pgr21-ai-seminar/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="제4회 PGR21 AI 세미나 · Generation is Done">
-<meta name="twitter:description" content="2026.11.29(일) 12:00 · 영등포. 데이터, 아트, 게임의 장벽이 무너진 세상에서 우리는 무엇을 해야 하는가. 참가·발표 접수 중.">
-<meta name="twitter:image" content="https://blueknight0.github.io/pgr21-ai-seminar/og.png?v=2">
+<meta name="twitter:description" content="2026.11.29(일) 영등포에서 열린 제4회 PGR21 AI 세미나의 기록. 33명이 모여 데이터, 아트, 게임에 대한 발표 10개를 나눴습니다.">
+<meta name="twitter:image" content="https://blueknight0.github.io/pgr21-ai-seminar/og.png?v=3">
 <title>Generation is Done</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,7 +74,7 @@ a { color: inherit; }
 .meta span { padding: 18px 0; }
 .meta span:nth-child(n+2) { padding-left: 12px; }
 .meta .live { justify-self: end; display: inline-flex; align-items: center; gap: 8px; color: var(--accent); }
-.meta .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 1.6s ease-in-out infinite; }
+.meta .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 @keyframes pulse { 50% { opacity: 0.25; } }
 
 .stage {
@@ -435,6 +435,34 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   .ticker-track, .meta .live::before, .dlg .more { animation: none; }
   .btn, .lineup li, .tabs label { transition: none; }
 }
+/* Archive: record section */
+.stats { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+.stats div { padding: 20px 20px 20px 0; min-width: 0; }
+.stats div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+.stats dt { color: var(--muted); }
+.stats dd { margin: 8px 0 0; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.stats b { font-family: var(--font-num); font-weight: 900; font-stretch: 62%; font-size: clamp(3.4rem, 2rem + 4vw, 6rem); line-height: 0.85; }
+.stats span { color: var(--muted); font-size: 0.9375rem; }
+.gallery { margin-top: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.gallery img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+.series { margin-top: clamp(36px, 5vw, 64px); }
+.series > .mono { margin: 0 0 12px; color: var(--accent); }
+.series ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.series li { display: grid; grid-template-columns: 6rem minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.series li .mono { color: var(--muted); }
+.series li b { font-family: var(--font-num); font-weight: 800; font-size: clamp(1.15rem, 1rem + 0.6vw, 1.5rem); }
+.series li i { font-style: normal; color: var(--muted); }
+.series li.now b, .series li.now .mono { color: var(--accent); }
+.thanks { margin: clamp(28px, 4vw, 48px) 0 0; font-size: 1rem; line-height: 1.7; }
+.thanks b { margin-right: 10px; color: var(--accent); }
+@media (max-width: 760px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .stats div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .gallery { grid-template-columns: minmax(0, 1fr); }
+  .series li { grid-template-columns: 4.5rem minmax(0, 1fr); }
+  .series li i { grid-column: 2; }
+}
 </style>
 </head>
 <body>
@@ -444,7 +472,7 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     <span>PGR21</span>
     <span>AI Seminar</span>
     <span>Vol.04 / 2026</span>
-    <span class="live" id="live">접수 준비 중</span>
+    <span class="live" id="live">행사 종료 · 기록 보관</span>
   </div>
 
   <div class="wrap stage">
@@ -463,14 +491,14 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     <div><dt class="mono">Date</dt><dd><span class="big">11.29</span><small>2026 · 일요일</small></dd></div>
     <div><dt class="mono">Start</dt><dd><span class="big">12:00</span><small>18:00까지 · 이후 2차</small></dd></div>
     <div><dt class="mono">Place</dt><dd><span class="big kr">이즈플레이 2호점</span><small>영등포역 인근 · <a href="https://map.naver.com/p/search/%EC%9D%B4%EC%A6%88%ED%94%8C%EB%A0%88%EC%9D%B4%202%ED%98%B8%EC%A0%90" target="_blank" rel="noopener">네이버지도 ↗</a></small></dd></div>
-    <div><dt class="mono">Seats</dt><dd><span class="big" id="seats">30</span><small id="seats-note">명 내외 · 피자와 음료 제공</small></dd></div>
+    <div><dt class="mono">People</dt><dd><span class="big" id="seats">33</span><small id="seats-note">명 참가 · 발표 10개</small></dd></div>
   </dl>
 
   <div class="sponsor-bar">
     <div class="wrap sponsors" aria-label="후원">
       <span class="mono lab">Sponsors</span>
       <div class="sp main"><span class="mono">후원</span><b>Psyki</b><b class="kr">성야무인</b><b>Tiny</b><b class="kr">유주하리</b><b class="kr">이슈타르</b><b class="kr">나혼자만레벨업</b><b class="kr">연구의 괴로움</b></div>
-      <div class="sp open"><span class="mono">후원</span><b>모집중</b><small>방장에게 문의</small></div>
+      
     </div>
   </div>
 </header>
@@ -508,12 +536,12 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   <section id="village" aria-labelledby="village-h">
     <div class="wrap">
       <div class="sec-top">
-        <div><p class="mono">Live · 접수자 마을</p><h2 id="village-h">먼저 온 사람들</h2></div>
-        <p class="side">접수 때 적은 한마디를 들고, 운영진 확인을 거쳐 내 아바타가 이 마을에 입주합니다. 걸어 다니며 주민에게 말을 걸어 보세요. 표지판도 읽을 수 있습니다.</p>
+        <div><p class="mono">Archive · 참가자 마을</p><h2 id="village-h">그날 모인 사람들</h2></div>
+        <p class="side">11월 29일에 모인 33명이 접수 때 적은 한마디를 들고 이 마을에 남아 있습니다. 주민들은 지금도 세미나실 객석에 앉아 있습니다. 걸어 들어가 말을 걸어 보세요.</p>
       </div>
-      <div class="game" id="game" tabindex="0" aria-label="접수자 마을. 방향키로 이동하고 Z 또는 스페이스로 말을 겁니다.">
+      <div class="game" id="game" tabindex="0" aria-label="참가자 마을. 방향키로 이동하고 Z 또는 스페이스로 말을 겁니다.">
         <canvas id="cv"></canvas>
-        <div class="hud"><span>주민 <b id="hud-n">0</b> / <span id="hud-cap" style="all:unset">30</span></span><span id="hud-me">손님으로 구경 중</span></div>
+        <div class="hud"><span>주민 <b id="hud-n">0</b>명</span><span id="hud-me">손님으로 구경 중</span></div>
         <div class="dlg" id="dlg" aria-live="polite"><span class="who" id="dlg-who"></span><span id="dlg-text"></span><span class="more" id="dlg-more">▼</span></div>
         <button class="snd" id="snd" type="button" aria-pressed="false">♪ 음악</button>
         <span class="dday" id="hud-dday"></span>
@@ -534,66 +562,8 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
         <h3 id="hunt-title">GAME 수풀에 경품몬이 나타났다</h3>
         <p id="hunt-state" role="status"></p>
         <p class="msg err" id="hunt-msg" role="alert"></p>
-        <form id="hunt-form" novalidate>
-          <input type="email" id="hunt-email" maxlength="120" autocomplete="email" placeholder="접수할 때 쓴 이메일" aria-label="접수할 때 쓴 이메일">
-          <button type="submit" id="hunt-go">트레이너 인증</button>
-        </form>
         <ul id="hunt-stock" aria-label="경품 현황"></ul>
-        <p class="note">볼을 던져도 경품이 도망갈 수 있습니다. 한 사람이 경품 하나만 잡을 수 있고, 잡은 경품은 마무리 시간에 드립니다.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="join" aria-labelledby="join-h">
-    <div class="wrap">
-      <div class="sec-top">
-        <div><p class="mono">Registration</p><h2 id="join-h">접수처</h2></div>
-        <p class="side" id="api-state">일반 참가와 발표 참가를 나눠 받습니다. 발표 참가자는 따로 참가 신청을 하지 않아도 됩니다.</p>
-      </div>
-      <div class="signup">
-        <div>
-          <p class="pick-head mono" id="pick-h">Step 1 · 접수 구분을 고르세요</p>
-          <div class="tabs" role="radiogroup" aria-labelledby="pick-h">
-            <label><input type="radio" name="kind" value="join" checked><span class="pick" aria-hidden="true"></span><span class="word" aria-hidden="true">Join</span><b>일반 참가</b><small>듣고, 묻고, 이야기 나누기</small></label>
-            <label><input type="radio" name="kind" value="talk"><span class="pick" aria-hidden="true"></span><span class="word" aria-hidden="true">Talk</span><b>발표 참가</b><small>무대에 서기 · 참가비 무료</small></label>
-          </div>
-          <dl class="terms">
-            <div><dt>대상</dt><dd>PGR21 AI포럼 톡방 멤버</dd></div>
-            <div><dt>그 외 참여</dt><dd>방장에게 별도 문의</dd></div>
-            <div><dt>참가비</dt><dd>일반 30,000원</dd></div>
-            <div><dt>발표자</dt><dd>참가비 무료</dd></div>
-            <div><dt>2차</dt><dd>18시 이후 · 배달음식 · 별도 비용</dd></div>
-            <div><dt>정원</dt><dd>35명 내외 · 초과 시 대기</dd></div>
-            <div><dt>입금·환불</dt><dd>접수 확인 메일로 안내</dd></div>
-          </dl>
-        </div>
-
-        <div>
-          <form id="form" data-type="join" novalidate>
-            <p class="pick-head mono" style="margin:0" id="step2">Step 2 · 일반 참가 정보를 적어 주세요</p>
-            <div class="notice" role="note">
-              <b>PGR21 AI포럼 톡방 멤버 대상 행사입니다.</b>
-              <p>닉네임은 톡방에서 쓰는 아이디와 똑같이 적어 주세요. 톡방 아이디와 일치하지 않으면 등록이 거부될 수 있습니다.</p>
-              <p>톡방 멤버가 아닌 분의 참여는 방장(짬뽕순두부)에게 따로 문의해 주세요.</p>
-            </div>
-            <label class="field"><span>톡방 닉네임<i>PGR21 AI포럼 톡방 아이디와 똑같이 · 마을과 명찰에도 쓰입니다 · 20자</i></span><input type="text" name="nick" maxlength="20" required autocomplete="nickname"></label>
-            <label class="field"><span>이메일<i>운영진만 봅니다 · 수정할 때 같은 이메일로 다시 내면 됩니다</i></span><input type="email" name="email" maxlength="120" required autocomplete="email"></label>
-            <label class="field"><span>한마디<i>마을에서 말을 걸면 내 아바타가 하는 대사 · 40자 · 운영진 확인 후 반영</i></span><input type="text" name="line" maxlength="40" required placeholder="생성은 끝났다. 나는 ___ 를 한다."></label>
-            <div class="talk-only">
-              <label class="field"><span>발표 제목<i>아직 없으면 TBD</i></span><input type="text" name="title" maxlength="80" placeholder="TBD"></label>
-              <label class="field"><span>발표 소개<i>세 질문 중 어디에 닿는지 적어 주면 좋습니다</i></span><textarea name="abstract" maxlength="600"></textarea></label>
-              <label class="field"><span>희망 발표 시간</span>
-                <select name="length"><option>10분</option><option selected>15분</option><option>20분</option><option>상관없음</option></select>
-              </label>
-            </div>
-            <label class="hp" aria-hidden="true">웹사이트<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-            <label class="check"><input type="checkbox" name="public" checked><span>마을과 발표 목록에 닉네임·한마디·발표 제목을 공개합니다. 끄면 접수만 되고 페이지에는 보이지 않습니다.</span></label>
-            <button class="btn" id="submit" type="submit"><span id="submit-label">일반 참가 접수</span></button>
-            <p class="msg" id="msg" role="status"></p>
-            <div class="welcome" id="welcome"><canvas id="me-face" width="16" height="16"></canvas><div><span class="seat" id="me-seat"></span><p id="me-text"></p></div></div>
-            <p class="note">비밀번호는 받지 않습니다. 이메일은 페이지에 공개되지 않습니다.</p>
-          </form>
-        </div>
+        <p class="note">행사 당일 마을 GAME 수풀에서 경품몬을 잡고, 가위바위보 맞교환 듀얼을 벌였습니다. 볼을 다 쓰고도 빈손인 사람은 「짬뽕순두부의 사랑」으로 남은 경품을 받아, 33명 모두 하나씩 가져갔습니다.</p>
       </div>
     </div>
   </section>
@@ -601,25 +571,10 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   <section aria-labelledby="talks-h">
     <div class="wrap">
       <div class="sec-top">
-        <div><p class="mono">Call for speakers · live</p><h2 id="talks-h">발표 신청 현황</h2></div>
-        <p class="side">발표 참가로 접수된 세션이 운영진 확인 후 올라옵니다. 순서와 시간은 확정 후 편성합니다.</p>
+        <div><p class="mono">Talks · 11.29</p><h2 id="talks-h">발표 10개</h2></div>
+        <p class="side">데이터, 아트, 게임. 세 질문 위에서 각자 겪은 것을 가져온 열 개의 발표입니다. 발표한 순서대로 적었습니다.</p>
       </div>
       <ol class="lineup" id="talks"><li><span class="empty">첫 번째 발표 신청을 기다리고 있습니다.</span></li></ol>
-    </div>
-  </section>
-
-  <section aria-labelledby="steps-h">
-    <div class="wrap">
-      <div class="sec-top">
-        <div><p class="mono">For speakers</p><h2 id="steps-h">발표자는 이렇게</h2></div>
-        <p class="side">비밀번호는 신청 항목으로 받지 않습니다.</p>
-      </div>
-      <ol class="steps">
-        <li><b>접수</b><span>위 접수처에서 발표 참가로 세션 제목·소개·이메일을 남깁니다.</span></li>
-        <li><b>초대</b><span>운영진 확인 후, 신청한 이메일의 노션 계정으로 본인 발표 페이지 편집 초대를 받습니다.</span></li>
-        <li><b>수정</b><span>초대받은 페이지에서 제목·소개·발표 파일을 언제든 고칩니다.</span></li>
-        <li><b>제출</b><span>마감까지 PDF와 원본·데모 백업을 올립니다. 자료·녹화 공개 여부는 따로 고릅니다.</span></li>
-      </ol>
     </div>
   </section>
 
@@ -627,7 +582,7 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     <div class="wrap">
       <div class="sec-top">
         <div><p class="mono">Timetable · 11.29</p><h2 id="prog-h">프로그램</h2></div>
-        <p class="side">발표 순서와 발표자는 자료를 받은 뒤 정해 공개합니다. 시간은 예정이며 조금씩 바뀔 수 있습니다. 발표 자료는 공개에 동의한 최종본만 행사 후 배포합니다.</p>
+        <p class="side">2026년 11월 29일 일요일, 영등포 이즈플레이 2호점에서 이 순서로 진행했습니다.</p>
       </div>
       <!-- 당일에는 스크립트가 지금 진행 중인 줄에 on을 붙인다. 각 줄의 <time>은 시작 시각(HH:MM)이어야 한다.
            발표자가 정해진 li.talk에는 data-nick(시트 닉네임 그대로)을 붙이면 세미나실 이젤 안내에도 그 순서로 나온다. -->
@@ -652,32 +607,45 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
       </ol>
     </div>
   </section>
-
-  <section aria-labelledby="faq-h">
+  <section id="record" aria-labelledby="record-h">
     <div class="wrap">
-      <div class="sec-top"><div><p class="mono">FAQ</p><h2 id="faq-h">자주 묻는 질문</h2></div></div>
-      <div class="faq">
-        <details><summary>톡방 멤버가 아닌데 참가할 수 있나요?</summary><p>이번 세미나는 PGR21 AI포럼 톡방 멤버를 대상으로 접수합니다. 그 외 참여를 원하시면 방장(짬뽕순두부)에게 별도로 문의해 주세요.</p></details>
-        <details><summary>닉네임은 아무거나 써도 되나요?</summary><p>아니요. PGR21 AI포럼 톡방에서 쓰는 아이디와 똑같이 적어 주세요. 운영진이 톡방 명단과 대조하며, 일치하지 않으면 등록이 거부될 수 있습니다.</p></details>
-        <details><summary>발표 참가자도 일반 참가를 따로 신청해야 하나요?</summary><p>아니요. 발표 참가 접수가 참가 신청을 겸합니다. 이미 일반 참가로 접수했다면 같은 이메일로 발표 참가를 다시 내면 발표로 바뀝니다.</p></details>
-        <details><summary>접수 내용을 고치고 싶어요.</summary><p>같은 이메일로 다시 접수하면 새로 추가되지 않고 기존 내용이 고쳐집니다. 좌석 번호는 그대로 유지됩니다.</p></details>
-        <details><summary>마을에 내 닉네임이 보이는 게 싫어요.</summary><p>접수할 때 공개 체크를 끄면 접수만 되고 마을과 발표 목록에는 나오지 않습니다. 이미 공개로 냈다면 같은 이메일로 체크를 끄고 다시 내 주세요.</p></details>
-        <details><summary>접수했는데 마을에 제가 안 보여요.</summary><p>마을 입주와 한마디는 운영진이 확인한 뒤에 반영됩니다. 같은 이메일로 닉네임·한마디·발표 제목을 바꿔 다시 내면 다시 확인을 거칩니다.</p></details>
-        <details><summary>식사와 2차는 어떻게 되나요?</summary><p>피자와 음료가 점심입니다. 따로 식사 시간을 두지 않고 발표를 들으며 드시면 됩니다. 18시 이후에는 같은 자리에서 2차 뒷풀이를 이어 갑니다. 배달음식을 시켜 먹으며 참가비와 별도로 비용이 듭니다. 종료 시간은 정하지 않았습니다.</p></details>
-        <details><summary>아바타는 고를 수 있나요?</summary><p>닉네임에서 자동으로 생성됩니다. 같은 닉네임이면 언제나 같은 모습이 나옵니다. Generation is Done이니까요.</p></details>
-        <details><summary>취소나 문의는 어디로 하나요?</summary><p>문의 채널과 환불 기준은 접수 확인 메일과 이 페이지에 안내합니다.</p></details>
+      <div class="sec-top">
+        <div><p class="mono">Record · 11.29</p><h2 id="record-h">그날의 기록</h2></div>
+        <p class="side">화면 너머로 보던 닉네임들이 얼굴이 된 하루. 사진 속 인물은 모두 모자이크 처리했습니다.</p>
       </div>
+      <dl class="stats">
+        <div><dt class="mono">People</dt><dd><b>33</b><span>명 참가</span></dd></div>
+        <div><dt class="mono">Talks</dt><dd><b>10</b><span>개 발표 · 6시간</span></dd></div>
+        <div><dt class="mono">Pizza</dt><dd><b>9</b><span>판 점심</span></dd></div>
+        <div><dt class="mono">Prizes</dt><dd><b>33</b><span>개 경품 · 전원 지급</span></dd></div>
+      </dl>
+      <div class="gallery">
+        <img src="review/pgr21_seminar4_01_mosaic.jpg" alt="세미나실 전경. 발표 화면 앞에 참가자들이 둘러앉아 있다." loading="lazy" width="1440" height="1080">
+        <img src="review/pgr21_seminar4_02_mosaic.jpg" alt="발표 중인 세미나 현장" loading="lazy" width="1440" height="1080">
+        <img src="review/pgr21_seminar4_03_mosaic.jpg" alt="발표 중인 세미나 현장" loading="lazy" width="1440" height="1080">
+        <img src="review/pgr21_seminar4_04_mosaic.jpg" alt="세미나를 마친 참가자들" loading="lazy" width="1440" height="1080">
+      </div>
+      <div class="series">
+        <p class="mono">PGR21 AI Seminar</p>
+        <ol>
+          <li><span class="mono">Vol.01</span><b>Out of the Frame</b><i>“오오? 이거 좋은데?”</i></li>
+          <li><span class="mono">Vol.02</span><b>Où allons-nous?</b><i>“으응? 이래도 되나..?”</i></li>
+          <li><span class="mono">Vol.03</span><b>AI Attack</b><i>“으악! 이거 큰일났네”</i></li>
+          <li class="now"><span class="mono">Vol.04</span><b>Generation is Done</b><i>무엇을, 왜 만들지 정하는 일</i></li>
+        </ol>
+      </div>
+      <p class="thanks"><b>Special Thanks</b> Psyki · 성야무인 · Tiny · 유주하리 · 이슈타르 · 나혼자만레벨업 · 연구의 괴로움, 그리고 이전 세미나에 함께해 주신 모든 분들.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="outro">See you<br>on <span>11.29</span></p>
+    <p class="outro">See you<br>at <span>Vol.05</span></p>
     <div class="foot">
       <span><b>운영</b> 짬뽕순두부(방장) · Tiny(부방장)</span>
-      <span>변경 사항이 생기면 바로 갱신합니다.</span>
-      <span><a href="?standby">프로젝터 대기 화면</a></span>
+      <span>2026.11.29 행사 종료 · 2026.12.07 기록 보관</span>
+      <span><a href="?standby">그날의 프로젝터 화면</a></span>
     </div>
   </div>
 </footer>
@@ -698,8 +666,9 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
 </div>
 
 <script>
-  // 구글 시트 Apps Script 웹 앱 URL(https://script.google.com/macros/s/.../exec)을 넣으면 접수와 마을이 켜집니다.
-  const API = "https://script.google.com/macros/s/AKfycbx774RYK9SGcBnJwkdRINd1RxjpGSEftSoMpf34-yQolo1KmC_YAw_4aKKi2krftPNu/exec";
+  // 행사가 끝나 접수 서버를 끊었다. 2026-12-07에 받아 둔 공개 명단과 최종 경품 결과로만 그린다.
+  const API = "";
+  const FROZEN = {"ok":true,"capacity":35,"total":33,"pending":0,"people":[{"nick":"Tiny","type":"talk","line":"오늘도 뽑으러 갑니다. 옥상으로 따라오십쇼.","title":"한 사람을 그리며 배운것들","seat":1,"status":"접수"},{"nick":"용럭","type":"join","line":"집에가고싶다","title":"","seat":2,"status":"접수"},{"nick":"열혈둥이","type":"talk","line":"11월 29일까지 동급생을 완성할수 있을까?","title":"꼭 남에게 재밋어야 할까요? - 게임제작 삽질기.","seat":3,"status":"접수"},{"nick":"유주하리","type":"talk","line":"나는 자른다","title":"ai 잡부인생의 삶","seat":4,"status":"접수"},{"nick":"기계새","type":"join","line":"딸깍","title":"","seat":5,"status":"접수"},{"nick":"만우","type":"join","line":"야옹","title":"","seat":6,"status":"접수"},{"nick":"수퍼카","type":"join","line":"Perfetto! 나카나카 사이콧스요 사스가 수퍼카~","title":"","seat":7,"status":"접수"},{"nick":"Psyki","type":"join","line":"이 몸 등 장","title":"","seat":8,"status":"접수"},{"nick":"지구돌기","type":"join","line":"언제 내자리는 AI에게 빼앗길까 ㅠㅠ","title":"","seat":9,"status":"접수"},{"nick":"무한의가락","type":"talk","line":"이번이 마지막 정모(?) 될 듯 합니다. 사유 : 12월 셋째 출산 예정","title":"AI 다이소: 이것저것 시켜보고 알게 된 팁들 공유","seat":10,"status":"접수"},{"nick":"성야무인","type":"talk","line":"나는 미친짓을 해서 식약처를 괴롭힌다","title":"모두를 똥쟁이로 만드는 방법","seat":11,"status":"접수"},{"nick":"larrabee","type":"join","line":"문과생의 좌충우돌 AI개발","title":"","seat":12,"status":"접수"},{"nick":"lunapolygon","type":"join","line":"냐냐냥","title":"","seat":13,"status":"접수"},{"nick":"ShuRA","type":"talk","line":"생성은 아직 안끝났음 아무튼 아님","title":"날씨의AI 만드는 이야기","seat":14,"status":"접수"},{"nick":"Hyunuk","type":"talk","line":"한국 가자마자 모임이..","title":"에이전트 스킬만으로는 부족하더라구요.","seat":15,"status":"접수"},{"nick":"Dropit","type":"join","line":"내가 따라잡을 수 있을까? AI DC가 늘어나는 세상의 스피드를","title":"","seat":16,"status":"접수"},{"nick":"라캉","type":"join","line":"줄","title":"","seat":17,"status":"접수"},{"nick":"이슈타르","type":"talk","line":"나도 한다. 발표.","title":"봇(Bot) 질 너도 할 수 있다.","seat":18,"status":"접수"},{"nick":"세령","type":"talk","line":"너도 나처럼 대체당했어?","title":"AI에게 대체당하는 방법","seat":19,"status":"접수"},{"nick":"BLT","type":"join","line":"요즘 밀린챗만 보고 있습니다 ㅜㅜ","title":"","seat":20,"status":"접수"},{"nick":"임시","type":"join","line":"임시회원입니다","title":"","seat":21,"status":"접수"},{"nick":"여름","type":"join","line":"구경은 그만할래","title":"","seat":22,"status":"접수"},{"nick":"백의화","type":"join","line":"치악산 복숭아 당도최고!","title":"","seat":23,"status":"접수"},{"nick":"멸천도","type":"join","line":"AI님 감사합니다. 충성충성","title":"","seat":24,"status":"접수"},{"nick":"시노슈","type":"join","line":"좋은하루","title":"","seat":25,"status":"접수"},{"nick":"크람프스","type":"join","line":"현 AI는 도구다. 사람이 스마트해야 한다.","title":"","seat":26,"status":"접수"},{"nick":"미라이네","type":"join","line":"무료세미나 공유 합니다. (패캠 관계자 X)","title":"","seat":27,"status":"접수"},{"nick":"경성","type":"join","line":"다들 AI가 쉽다는데 나는 왜","title":"","seat":28,"status":"접수"},{"nick":"쿠우","type":"join","line":"나는 딸깍 한다.","title":"","seat":29,"status":"접수"},{"nick":"똔똔","type":"join","line":"일은하기싫고 돈은벌고싶다","title":"","seat":30,"status":"접수"},{"nick":"네오@고","type":"join","line":"완성했다. 나는 창작을 한다","title":"","seat":31,"status":"접수"},{"nick":"나혼자만레벨업","type":"talk","line":"같이 레벨업 합시다!","title":"10+개의 슬롭 게임을 만들면서 느낀 AI가 아직 할 수 없는 것들","seat":32,"status":"접수"},{"nick":"랑비","type":"join","line":"zzzzZZZ...","title":"","seat":33,"status":"접수"}],"absent":[{"nick":"SLOWRAIN","line":"느리게 내리는 비처럼 사과도 늦었습니다. 불참해서 정말 죄송합니다."}],"hunt":{"open":false,"balls":3,"prizes":[{"name":"키보드","total":1,"rate":10,"look":"keyboard","left":0},{"name":"태블릿","total":10,"rate":20,"look":"tablet","left":0},{"name":"스팀 1만원권","total":5,"rate":45,"look":"steam","left":0},{"name":"책","total":1,"rate":45,"look":"book","left":0},{"name":"투썸 기프티콘","total":10,"rate":70,"look":"cafe","left":0},{"name":"제미나이 3개월 쿠폰","total":1,"rate":15,"look":"gemini","left":0},{"name":"구글플레이 1만원권","total":5,"rate":45,"look":"gplay","left":0}],"feed":[{"at":1795941482492,"kind":"duel","nick":"랑비","target":"미라이네","prize":"제미나이 3개월 쿠폰","ok":true},{"at":1795941489960,"kind":"duel","nick":"네오@고","target":"수퍼카","prize":"태블릿","ok":false},{"at":1795941497860,"kind":"duel","nick":"백의화","target":"라캉","prize":"태블릿","ok":false},{"at":1795941500692,"kind":"duel","nick":"멸천도","target":"크람프스","prize":"태블릿","ok":true},{"at":1795941502294,"kind":"duel","nick":"여름","target":"열혈둥이","prize":"태블릿","ok":false},{"at":1795941555992,"kind":"duel","nick":"미라이네","target":"랑비","prize":"제미나이 3개월 쿠폰","ok":false},{"at":1795941565223,"kind":"duel","nick":"BLT","target":"멸천도","prize":"태블릿","ok":false},{"at":1795941608054,"kind":"duel","nick":"나혼자만레벨업","target":"이슈타르","prize":"투썸 기프티콘","ok":false},{"at":1795958672042,"kind":"love","nick":"만우","prize":"스팀 1만원권","ok":true},{"at":1795958672042,"kind":"love","nick":"성야무인","prize":"구글플레이 1만원권","ok":true}],"duel":{"open":false,"holders":[{"nick":"Tiny","prize":"구글플레이 1만원권","look":"gplay","shield":false},{"nick":"용럭","prize":"태블릿","look":"tablet","shield":true},{"nick":"열혈둥이","prize":"태블릿","look":"tablet","shield":true},{"nick":"유주하리","prize":"구글플레이 1만원권","look":"gplay","shield":false},{"nick":"기계새","prize":"키보드","look":"keyboard","shield":false},{"nick":"만우","prize":"스팀 1만원권","look":"steam","shield":false},{"nick":"수퍼카","prize":"태블릿","look":"tablet","shield":true},{"nick":"Psyki","prize":"태블릿","look":"tablet","shield":false},{"nick":"지구돌기","prize":"스팀 1만원권","look":"steam","shield":false},{"nick":"무한의가락","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"성야무인","prize":"스팀 1만원권","look":"steam","shield":false},{"nick":"larrabee","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"lunapolygon","prize":"구글플레이 1만원권","look":"gplay","shield":false},{"nick":"ShuRA","prize":"태블릿","look":"tablet","shield":false},{"nick":"Hyunuk","prize":"스팀 1만원권","look":"steam","shield":false},{"nick":"Dropit","prize":"태블릿","look":"tablet","shield":false},{"nick":"라캉","prize":"태블릿","look":"tablet","shield":true},{"nick":"이슈타르","prize":"투썸 기프티콘","look":"cafe","shield":true},{"nick":"세령","prize":"태블릿","look":"tablet","shield":false},{"nick":"BLT","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"임시","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"여름","prize":"구글플레이 1만원권","look":"gplay","shield":false},{"nick":"백의화","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"멸천도","prize":"태블릿","look":"tablet","shield":true},{"nick":"시노슈","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"크람프스","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"미라이네","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"경성","prize":"스팀 1만원권","look":"steam","shield":false},{"nick":"쿠우","prize":"투썸 기프티콘","look":"cafe","shield":false},{"nick":"똔똔","prize":"태블릿","look":"tablet","shield":false},{"nick":"네오@고","prize":"구글플레이 1만원권","look":"gplay","shield":false},{"nick":"나혼자만레벨업","prize":"책","look":"book","shield":false},{"nick":"랑비","prize":"제미나이 3개월 쿠폰","look":"gemini","shield":true}]}}};
   const CAPACITY = 35;
   const ME_KEY = "pgr21-ai4-me";
 
@@ -737,7 +706,7 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   };
 
   // ───── Ticker ─────
-  const phrases = ["Generation is Done", "2026.11.29 SUN 12:00", "Data · Art · Game", "영등포 이즈플레이 2호점", "Call for Speakers", "Sponsored by Psyki · 성야무인 · Tiny · 유주하리 · 이슈타르 · 나혼자만레벨업 · 연구의 괴로움", "PGR21 AI Seminar Vol.04"];
+  const phrases = ["Generation is Done", "2026.11.29 SUN 12:00", "Data · Art · Game", "영등포 이즈플레이 2호점", "33 People · 10 Talks", "Sponsored by Psyki · 성야무인 · Tiny · 유주하리 · 이슈타르 · 나혼자만레벨업 · 연구의 괴로움", "PGR21 AI Seminar Vol.04", "Thank you, see you at Vol.05"];
   const set = phrases.map((p) => `<span>${p}</span>`).join("");
   $("ticker").innerHTML = set + set + set + set;
 
@@ -1047,13 +1016,13 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   let me = store.get();
   const SIGNS = {
     "22,12": () => [["안내판", "GENERATION IS DONE"], ["안내판", "제4회 PGR21 AI 세미나 · 2026년 11월 29일 일요일 12:00 · 영등포 이즈플레이 2호점"]],
-    "32,14": () => [["마을 게시판", `마을 주민 ${people.length}명 · 입주 심사 중 ${pending}명 · 정원 ${CAPACITY}명`], ["마을 게시판", ddayLine()], ["마을 게시판", "접수를 마치고 운영진 확인을 받으면 이 마을에 내 아바타가 입주한다고 적혀 있다."]],
+    "32,14": () => [["마을 게시판", `마을 주민 ${people.length}명 · 발표 10개 · 2026년 11월 29일`], ["마을 게시판", ddayLine()], ["마을 게시판", "주민들은 아직 세미나실에 앉아 그날 이야기를 하고 있다."]],
     "13,12": () => [["ART 정원", "그림이 몇 초 만에 피어나는 곳."], ["ART 정원", "고르고 버리는 취향도 창작일까?"]],
     "15,22": () => [["DATA 호수", "분석은 한 줄 프롬프트가 됐다."], ["DATA 호수", "그럼 어떤 질문을 던질지는 누가 정하지?"]],
     "34,22": () => [["GAME 수풀", "코드도, 에셋도, NPC 대사도 생성된다."], ["GAME 수풀", "…방금 그 대사도? 그럼 재미는 누가 설계하지?"],
       ...(hunt && hunt.open ? [["GAME 수풀", `경품몬 출몰 중! ${hunt.prizes.filter((p) => p.left).map((p) => `${p.name} ${p.left}`).join(" · ") || "지금은 모두 주인을 찾아갔다."}`]] : [])],
   };
-  const IDLE_LINES = ["생성은 끝났대. 그럼 이제 우린 뭘 하지?", "11월 29일에 여기서 봐!", "오늘은 만들러 온 게 아니라 이야기하러 왔어.", "프롬프트 쓰다 보니 벌써 11월이네.", "피자는 발표 들으면서 먹는 점심이래. 2차는 배달이고."];
+  const IDLE_LINES = ["생성은 끝났대. 그럼 이제 우린 뭘 하지?", "11월 29일, 여기서 만났지.", "만들러 온 게 아니라 이야기하러 왔었어.", "피자 아홉 판이 금방 사라졌어.", "다음 세미나에서 또 보자."];
   // 불참자는 광장 십자가에 매달린다. 시트 '불참' 탭에 한마디가 없으면 아래 사죄 문구 중 하나를 말한다.
   const APOLOGY_LINES = ["불참해서 진심으로 죄송합니다. 여기 매달려 반성하겠습니다.", "29일에 못 가서 정말 죄송합니다… 피자는 제 몫까지 드세요.", "죄인은 할 말이 없습니다. 다음 세미나엔 꼭 가겠습니다.", "여러분 발표 못 들어서 너무 아쉽고 죄송합니다. 자료라도 꼭 보겠습니다."];
   const CROSS_SLOTS = [[22, 19], [26, 19], [20, 19], [28, 19], [22, 21], [26, 21], [20, 21], [28, 21], [18, 19], [30, 19], [18, 21], [30, 21]];
@@ -1271,10 +1240,9 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     if (box.hidden) return;
     const state = $("hunt-state"), left = huntLeft();
     $("hunt-title").textContent = duelOpen() ? "듀얼 타임: 가위바위보로 경품을 맞바꿔라" : hunt.open || (trainer && trainer.test) ? "GAME 수풀에 경품몬이 나타났다" : "경품몬 잡기 결과";
-    $("hunt-form").hidden = !!trainer || !(hunt.open || duelOpen() || qs.has("hunt"));
     state.replaceChildren();
     if (trainer && trainer.test) $("hunt-msg").textContent = "테스트 모드입니다. 결과는 기록되지 않습니다. 경품을 받거나 볼을 다 쓰면 볼이 다시 채워집니다.";
-    if (!trainer && !hunt.open && !duelOpen()) state.textContent = "경품몬 잡기가 닫혀 있습니다. 누가 무엇을 가져갔는지는 아래에서 볼 수 있습니다.";
+    if (!trainer && !hunt.open && !duelOpen()) state.textContent = "경품몬 잡기와 듀얼이 끝난 뒤 최종 결과입니다.";
     else if (!trainer) state.textContent = duelOpen() ? "접수할 때 쓴 이메일로 트레이너 인증을 하면 듀얼에 참가할 수 있습니다."
       : "접수할 때 쓴 이메일로 트레이너 인증을 하면 마을 동쪽 GAME 수풀에서 경품몬을 잡을 수 있습니다.";
     else if (trainer.prize) state.textContent = `${trainer.nick} 님의 경품: 「${trainer.prize}」. 마무리 시간에 운영진에게 이 화면을 보여 주세요.`
@@ -1293,7 +1261,7 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
       const li = document.createElement("li"), name = document.createElement("b"), who = document.createElement("span");
       name.textContent = p.name;
       who.textContent = holders.filter((h) => h.prize === p.name).map((h) => h.nick).join(" · ") || (p.left < p.total ? "" : "아직 없음");
-      li.append(name, ` 남은 ${p.left}/${p.total}`, who);
+      li.append(name, ` ${p.total}개`, who);
       return li;
     }), ...(hidden > 0 ? [Object.assign(document.createElement("li"), { textContent: `이름을 공개하지 않은 당첨자 ${hidden}명` })] : []));
   }
@@ -1347,12 +1315,6 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
       signing = false; $("hunt-go").disabled = false;
     }
   }
-  $("hunt-form").addEventListener("submit", (ev) => {
-    ev.preventDefault();
-    const email = $("hunt-email").value.trim().toLowerCase();
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { $("hunt-msg").textContent = "이메일 주소를 확인해 주세요."; return; }
-    signTrainer(email);
-  });
 
   // 수풀 칸에 발을 디딜 때마다 부른다.
   function onStep() {
@@ -2004,7 +1966,8 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   // ───── Data: people & speakers ─────
   function renderTalks() {
     const ol = $("talks");
-    const talks = people.filter((p) => p.type === "talk");
+    const order = [...document.querySelectorAll(".prog li.talk")].map((li) => li.dataset.nick);
+    const talks = people.filter((p) => p.type === "talk").sort((a, b) => order.indexOf(a.nick) - order.indexOf(b.nick));
     ol.replaceChildren();
     if (!talks.length) {
       const li = document.createElement("li");
@@ -2021,36 +1984,18 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
   }
   let total = 0, pending = 0; // 승인 대기자까지 포함한 전체 접수 수
   function renderCounts() {
-    const left = Math.max(0, CAPACITY - total);
-    $("seats").textContent = API ? left : CAPACITY;
-    $("seats-note").textContent = API ? `자리 남음 · 정원 ${CAPACITY}명` : "명 내외 · 피자와 음료 제공";
-    $("live").textContent = API ? (left ? "접수 중" : "대기 접수 중") : "접수 준비 중";
+    $("seats").textContent = total;
+    $("seats-note").textContent = `명 참가 · 발표 ${people.filter((p) => p.type === "talk").length}개`;
   }
-  async function loadPeople() {
-    if (!API) return;
-    try {
-      const res = await fetch(API, { cache: "no-store" });
-      const data = await res.json();
-      if (!data.ok) return;
-      total = data.total || 0; pending = data.pending || 0;
-      seatsLeft = Math.max(0, CAPACITY - total);
-      syncPeople(data.people || [], data.absent || []);
-      renderTalks(); renderCounts();
-      hunt = data.hunt || null;
-      if (hunt && trainer && trainer.test) hunt.open = true; // 테스트 모드는 닫혀 있어도 수풀이 열린다
-      const mine = trainer && holderOf(trainer.nick); // 듀얼로 내 경품이 바뀌었으면 따라간다
-      if (mine) trainer.prize = mine.prize;
-      paintHunt();
-      if (hunt && !trainer && !standby) { // 전에 인증한 이메일이 있으면 이어서 쓴다
-        let saved = "";
-        try { saved = localStorage.getItem(TRAINER_KEY) || ""; } catch {}
-        if (saved) signTrainer(saved, true);
-      }
-    } catch (err) { /* 다음 주기에 다시 시도 */ }
+  function loadPeople() {
+    const data = FROZEN;
+    total = data.total; pending = 0; seatsLeft = 0;
+    syncPeople(data.people, data.absent);
+    renderTalks(); renderCounts();
+    hunt = data.hunt;
+    paintHunt();
   }
-  renderCounts();
-  if (API) { loadPeople(); setInterval(loadPeople, 30000); }
-  else $("api-state").textContent = "접수 연결 준비 중입니다. 열리면 이 자리에서 바로 신청할 수 있습니다.";
+  loadPeople();
   const paintDday = () => { const d = dday(); $("hud-dday").textContent = d > 0 ? `D-${d}` : d === 0 ? "D-DAY" : ""; };
   // 프로그램 표: 당일에는 지금 진행 중인 줄을, 그 전에는 첫 줄을 강조한다.
   const progItems = [...document.querySelectorAll(".prog li")];
@@ -2114,56 +2059,6 @@ footer { padding-block: clamp(56px, 8vw, 112px) 40px; }
     awake(); document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") awake(); });
   }
 
-  // ───── Form ─────
-  const form = $("form");
-  const label = { join: "일반 참가 접수", talk: "발표 참가 접수" };
-  document.querySelectorAll('input[name="kind"]').forEach((r) => r.addEventListener("change", () => {
-    form.dataset.type = r.value; $("submit-label").textContent = label[r.value];
-    $("step2").textContent = `Step 2 · ${r.value === "talk" ? "발표 참가" : "일반 참가"} 정보를 적어 주세요`;
-  }));
-  if (!API) { $("submit").disabled = true; $("submit-label").textContent = "접수 오픈 예정"; }
-
-  form.addEventListener("submit", async (ev) => {
-    ev.preventDefault();
-    if (!API) return;
-    const fd = new FormData(form);
-    const type = form.dataset.type;
-    const msg = $("msg");
-    msg.className = "msg";
-    const nick = String(fd.get("nick") || "").trim();
-    const email = String(fd.get("email") || "").trim();
-    if (!nick) { msg.className = "msg err"; msg.textContent = "닉네임을 적어 주세요."; return; }
-    if (!String(fd.get("line") || "").trim()) { msg.className = "msg err"; msg.textContent = "마을에서 할 한마디를 적어 주세요."; return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.className = "msg err"; msg.textContent = "이메일 주소를 확인해 주세요."; return; }
-    const body = {
-      type, nick, email, line: fd.get("line"), public: fd.get("public") === "on", website: fd.get("website"),
-      title: fd.get("title"), abstract: fd.get("abstract"), length: fd.get("length"),
-    };
-    $("submit").disabled = true; msg.textContent = "생성 중…";
-    try {
-      // text/plain 본문이라 프리플라이트 없이 Apps Script로 바로 갑니다.
-      const res = await fetch(API, { method: "POST", body: JSON.stringify(body) });
-      const data = await res.json();
-      if (!data.ok) throw new Error(data.error);
-      msg.textContent = data.updated ? "기존 접수 내용을 고쳤습니다." : "접수됐습니다. 확인 메일은 운영진이 따로 보냅니다.";
-      me = nick; store.set(nick);
-      const face = $("me-face").getContext("2d");
-      face.clearRect(0, 0, 16, 16); face.drawImage(sprite(lookOf(nick), "down", 0), 0, 0);
-      $("me-seat").textContent = "#" + String(data.seat).padStart(2, "0");
-      $("me-text").textContent = data.status === "대기"
-        ? `${nick} 님, 정원이 차서 대기 명단에 올랐습니다. 자리가 나면 연락드립니다.`
-        : data.approved
-          ? `${nick} 님은 이미 마을 주민입니다. 위로 올라가 걸어 보세요.`
-          : `${nick} 님의 아바타가 생성됐습니다. 운영진이 확인하면 마을에 입주하고 한마디가 반영됩니다.`;
-      $("welcome").classList.add("show");
-      await loadPeople();
-    } catch (err) {
-      msg.className = "msg err";
-      msg.textContent = err.message === "invalid" ? "입력값을 확인해 주세요." : "접수가 전달되지 않았습니다. 잠시 뒤 다시 시도해 주세요.";
-    } finally {
-      $("submit").disabled = false;
-    }
-  });
 </script>
 </body>
 </html>
